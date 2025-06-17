@@ -76,3 +76,7 @@ flutter {
 dependencies {
     implementation 'com.google.firebase:firebase-appcheck-debug:16.0.0-beta01'
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
